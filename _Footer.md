@@ -1,1 +1,1 @@
-Epic gamer footer
+Maintained by tevtongermany
