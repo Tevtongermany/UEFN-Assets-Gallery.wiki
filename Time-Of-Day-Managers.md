@@ -1,4 +1,4 @@
-# TODM
+# Battle Royal TODM
 ## ch1 TODM
 ```
 /Script/Engine.BlueprintGeneratedClass'/Game/TimeOfDay/TODM/BR/TODM_BR.TODM_BR_C'
@@ -21,11 +21,11 @@ Use The old skydome if you want to change anything like the lighting and stuff
 ```
 /Game/TimeOfDay/TODM/BR/s11/TODM_Creative.TODM_Creative_C
 ```
-## STW TODM
+# STW TODM
 ```
 /Script/Engine.BlueprintGeneratedClass'/Game/TimeOfDay/TODM/STW/TODM_STW_Parent.TODM_STW_Parent_C'
 ```
-### STW Childern TODM
+## STW Childern TODM
 
 ``` 
 /Script/Engine.BlueprintGeneratedClass'/Game/TimeOfDay/TODM/STW/Children/TOD_R99_StormGate.TOD_R99_StormGate_C'
