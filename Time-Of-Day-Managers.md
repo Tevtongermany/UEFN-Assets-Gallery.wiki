@@ -1,3 +1,5 @@
+# Info
+Almost every TODM is banned because epic is being a dick
 # Battle Royal TODM
 ## ch1 TODM
 ```
