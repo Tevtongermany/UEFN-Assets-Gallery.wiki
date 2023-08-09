@@ -14,8 +14,9 @@
 [Save Point](https://github.com/Tevtongermany/UEFN-Assets-Gallery/raw/main/Devices/Save%20Point)
 ### Shared Save Data Device
 [SSDD](https://github.com/Tevtongermany/UEFN-Assets-Gallery/raw/main/Devices/SSDD)
-### Old radio
-[Old radio](https://github.com/Tevtongermany/UEFN-Assets-Gallery/raw/main/Devices/Oldradio)
+### radio
+[Old radio](https://github.com/Tevtongermany/UEFN-Assets-Gallery/raw/main/Devices/Oldradio) | 
+[Streaming Radio](https://github.com/Tevtongermany/UEFN-Assets-Gallery/raw/main/Devices/Streaming%20Radio)
 ### Item Shop
 [item shop V2](https://github.com/Tevtongermany/UEFN-Assets-Gallery/raw/main/Devices/ItemShopV2) | 
 [item shop](https://github.com/Tevtongermany/UEFN-Assets-Gallery/raw/main/Devices/ItemShop)
